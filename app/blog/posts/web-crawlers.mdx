@@ -1,0 +1,25 @@
+---
+title: 'Are AI crawlers taking over the internet?'
+publishedAt: '2026-12-04'
+summary: 'After deploying this blog site and looking at the Next.js analytics, I noticed tons of requests from claudebot.'
+---
+
+It feels like scalping and data mining has been taken to a new level of extreme, especially with the advent of LLMs, and how no one really seems to care
+about the amount of information (copyrighted or not) being taken by big AI players like OpenAI and Anthropic. While data collection has always been an issue, especially on
+centralized internet platforms like Google, which harvest large amounts of user data for advertising, I believe it continues to get worse. Privacy is becoming virtually non-existent
+with the risk of having everything humans create being used to train LLMs without their knowledge.
+
+## What are web crawlers?
+
+Web crawlers have existed for a while now, and I've heard of them actually being useful for web indexing and SEO, with the robots.txt file specifying what they are and aren't allowed to crawl (for the crawlers that even follow it).
+
+Some AI web crawlers differ traditional search engine crawlers in that they are used to collect data from the internet to train LLMs, while others are used for AI-powered search.
+
+## Rise of AI crawlers
+
+There's this fascinating blog post from Vercel on exactly this topic if you want a more in-depth discussion, [The rise of the AI crawler](https://vercel.com/blog/the-rise-of-the-ai-crawler).
+
+## So how much organic traffic really is there?
+
+When I deployed this site on Vercel, I noticed hundreds of requests to my site from AI crawlers, including ClaudeBot, GPTBot, and OAI-SearchBot. I immediately enabled bot management, and that did seem to significantly
+help, but the trade-off is that potential bots or legitimate users may now be required to complete a challenge.
