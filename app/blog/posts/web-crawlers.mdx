@@ -1,25 +1,38 @@
 ---
-title: 'Are AI crawlers taking over the internet?'
+title: 'Is the internet becoming a training dataset?'
 publishedAt: '2026-12-04'
-summary: 'After deploying this blog site and looking at the Next.js analytics, I noticed tons of requests from claudebot.'
+summary: 'An exploration of AI crawlers, large-scale data collection, content ownership, and the future of the open internet.'
 ---
 
-It feels like scalping and data mining has been taken to a new level of extreme, especially with the advent of LLMs, and how no one really seems to care
+It feels like web scraping and data mining have been taken to a new extreme, especially with the advent of LLMs, and how no one really seems to care
 about the amount of information (copyrighted or not) being taken by big AI players like OpenAI and Anthropic. While data collection has always been an issue, especially on
 centralized internet platforms like Google, which harvest large amounts of user data for advertising, I believe it continues to get worse. Privacy is becoming virtually non-existent
 with the risk of having everything humans create being used to train LLMs without their knowledge.
 
-## What are web crawlers?
+## From search engine crawlers to AI crawlers
 
 Web crawlers have existed for a while now, and I've heard of them actually being useful for web indexing and SEO, with the robots.txt file specifying what they are and aren't allowed to crawl (for the crawlers that even follow it).
 
-Some AI web crawlers differ traditional search engine crawlers in that they are used to collect data from the internet to train LLMs, while others are used for AI-powered search.
-
-## Rise of AI crawlers
-
-There's this fascinating blog post from Vercel on exactly this topic if you want a more in-depth discussion, [The rise of the AI crawler](https://vercel.com/blog/the-rise-of-the-ai-crawler).
-
-## So how much organic traffic really is there?
-
-When I deployed this site on Vercel, I noticed hundreds of requests to my site from AI crawlers, including ClaudeBot, GPTBot, and OAI-SearchBot. I immediately enabled bot management, and that did seem to significantly
+Some AI web crawlers differ from traditional search engine crawlers in that they are used to collect data from the internet to train LLMs, while others are used for AI-powered search. When I deployed this site on Vercel, I noticed hundreds of requests to my site from AI crawlers, including ClaudeBot, GPTBot, and OAI-SearchBot. I immediately enabled bot management, and that did seem to significantly
 help, but the trade-off is that potential bots or legitimate users may now be required to complete a challenge.
+
+## The rise of AI crawlers
+
+There's this fascinating blog post from Vercel on exactly this topic if you want a more in-depth discussion, [The rise of the AI crawler](https://vercel.com/blog/the-rise-of-the-ai-crawler). According to Vercel, GPTBot, ClaudeBot, AppleBot, and PerplexityBot accounted for "nearly 1.3 billion fetches," which was "a little over 28% of Googlebot's volume" (I'm assuming this is both Googlebot Smartphone and GoogleBot Desktop). In contrast to Googlebot, which can improve site visibility and show more relevant info in Google search and is also [included in Google's SEO documentation](https://developers.google.com/search/docs/fundamentals/how-search-works), these AI crawlers have little to no benefit to the actual site owners, other than the rare occasion that an LLM references your site to a user. So I started wondering, how much organic traffic is still remaining on the internet? And are there any advancements in protecting user-generated content from becoming training data for LLMs?
+
+## Data collection and the closed AI industry
+
+This has been an issue for years now, as even the legendary [ImageNet](https://ieeexplore.ieee.org/document/5206848) with 3.2 million images collected from the internet. However, the scale of data mining has vastly changed since ImageNet and data is being collected 24/7 through automated tools, and crawlers are just one of them. This [article](https://clouddb.substack.com/p/report-openai-is-shopping-for-5-exabytes) from March, 2025 states that OpenAI is supposedly aiming for over 5 exabytes of storage in their data centers. I find it completely insane that these companies can store exabytes of data, and keep it all proprietary and to themselves. This makes the [distilling of these LLMs](https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a) by Chinese-based AI companies a deserved slap in the face to the closed AI industry of North America, and a huge win to local AI hobbyists and your average FOSS supporter.
+
+## Who benefits from AI crawling?
+
+This now begs the question, how much organic traffic really is there, and I did some digging on that topic, and was extremely surprised by the result. First, I came across [this blog post](blog.cloudflare.com/content-independence-day-no-ai-crawl-without-compensation/) from Cloudflare, talking about the same issue I am (the title is literally "Content Independence Day: no AI crawl without compensation!"). This [very interesting post by Cloudflare](https://blog.cloudflare.com/agentic-internet-bot-report/) (again) showed me some very shocking data. I'll list some of it here (thank you Cloudflare):
+
+- For all new domains on Cloudflare, AI training crawlers were blocked by default unless domain owners chose otherwise (this genuinely surprised me). This is called the "Content Independence Day" by Cloudflare, which began July 1, 2025
+- 52% of crawler requests are now for AI training as of June 2026, up from 22% in Spring 2025
+- 1700%+ increase in daily AI-agent requests on Cloudflare's network over a single year (June 2025 to May 2026)
+- Industry-agnostic implications (retail, computer software, IT, finance, everyone is affected)
+
+# The future of the open internet
+
+The fact that these AI bots are crawling websites at massive scale, are uncompensated, and supposedly send little referral traffic back to creators, is honestly disgusting, and it makes me feel we are heading towards a dead internet. It also is kind of interesting how similar our situation is to Cyberpunk, maybe we should create a [Blackwall](https://cyberpunk.fandom.com/wiki/Blackwall). Anyways, hopefully as AI development slows down by these reckless frontier labs, other sectors will begin catching up and the infrastructure surrounding them will be developed as well [(this essay from Michael Nielsen hit the nail on the head, definitely recommend a read)](https://neuralnetworksanddeeplearning.com/).
