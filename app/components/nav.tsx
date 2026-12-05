@@ -12,7 +12,10 @@ const navItems = {
   },
   '/cv' : {
     name: 'cv',
-  }
+  },
+  '/scripts' : {
+    name: 'scripts',
+  },
 }
 
 export function Navbar() {

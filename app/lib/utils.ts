@@ -52,3 +52,7 @@ function getMDXData(dir) {
 export function getBlogPosts() {
   return getMDXData(path.join(process.cwd(), 'app', 'blog', 'posts'))
 }
+
+export function getScriptPosts() {
+  return getMDXData(path.join(process.cwd(), 'app', 'scripts', 'posts'))
+}

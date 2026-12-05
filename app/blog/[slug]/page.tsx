@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation'
 import { CustomMDX } from 'app/components/mdx'
-import { getBlogPosts } from 'app/blog/utils'
+import { getBlogPosts } from 'app/lib/utils'
 import { baseUrl } from 'app/sitemap'
 
 export async function generateStaticParams() {
