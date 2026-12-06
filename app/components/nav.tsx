@@ -7,14 +7,14 @@ const navItems = {
   '/blog': {
     name: 'blog',
   },
+  '/scripts' : {
+    name: 'scripts',
+  },
   '/whoami': {
     name: 'whoami',
   },
   '/cv' : {
     name: 'cv',
-  },
-  '/scripts' : {
-    name: 'scripts',
   },
 }
 
